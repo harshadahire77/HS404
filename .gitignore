@@ -30,3 +30,7 @@ Thumbs.db
 app_backup/
 hs404_old/
 hs404/
+.env
+.env.*
+!.env.example
+!.env.workspace.example

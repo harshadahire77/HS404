@@ -1,0 +1,113 @@
+/* HS404 — featured project cards. All styling is scoped to this page. */
+.hs404-site.hs-projects-page .pj-main {
+  --pj-accent: #7ae4be;
+  --pj-art-bg: #101e18;
+  --pj-art-ink: #a2e8cd;
+  --pj-art-shell: #14251e;
+  --pj-art-glow: #3eb48927;
+  padding: 42px 0 64px;
+  background: radial-gradient(ellipse at 87% 0, #3eb4890d, transparent 44%);
+}
+:root[data-theme="light"] .hs404-site.hs-projects-page .pj-main {
+  --pj-accent: #237a5b;
+  --pj-art-bg: #e7f3ed;
+  --pj-art-ink: #237a5b;
+  --pj-art-shell: #f5fbf8;
+  --pj-art-glow: #3eb48928;
+}
+.hs-projects-page .pj-crumb {display:flex;align-items:center;gap:10px;font-size:13px;color:var(--h-muted);margin-bottom:36px;}
+.hs-projects-page .pj-crumb a:hover {color:var(--pj-accent);}
+.hs-projects-page .pj-crumb [aria-current] {color:var(--h-text);}
+.hs-projects-page .pj-intro {max-width:810px;margin-bottom:38px;}
+.hs-projects-page .pj-kicker {display:inline-flex;align-items:center;gap:10px;color:var(--pj-accent);font:600 11px/1.5 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase;}
+.hs-projects-page .pj-kicker::before {content:"";width:21px;height:1px;background:currentColor;}
+/* Projects hero — teamwork and innovation */
+.hs404-site.hs-projects-page .pj-intro h1 {
+  font-size: clamp(34px, 4.4vw, 64px);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  margin: 15px 0 16px;
+  color: var(--h-text);
+  text-wrap: balance;
+}
+.hs404-site.hs-projects-page .pj-intro h1 em {
+  color: var(--pj-accent);
+  font-style: normal;
+}
+@supports (background-clip: text) {
+  .hs404-site.hs-projects-page .pj-intro h1 em {
+    background-image: linear-gradient(110deg, #d9fff0, #7ae4be 52%, #3eb489);
+    background-clip: text;
+    color: transparent;
+  }
+  :root[data-theme="light"] .hs404-site.hs-projects-page .pj-intro h1 em {
+    background-image: linear-gradient(110deg, #174a38, #237a5b 65%, #237a5b);
+  }
+}
+@media (forced-colors: active) {
+  .hs404-site.hs-projects-page .pj-intro h1 em {
+    background: none;
+    color: CanvasText;
+  }
+}
+.hs-projects-page .pj-intro p {font-size:17px;line-height:1.65;max-width:710px;}
+.hs-projects-page .pj-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch;}
+.hs-projects-page .pj-card {display:flex;flex-direction:column;min-width:0;overflow:hidden;border:1px solid var(--h-line);border-radius:16px;background:var(--h-card);box-shadow:0 5px 16px #00000008;scroll-margin-top:100px;transition:border-color .2s;}
+.hs-projects-page .pj-card:hover,.hs-projects-page .pj-card:target {border-color:var(--pj-accent);}
+.hs-projects-page .pj-art {position:relative;display:grid;place-items:center;aspect-ratio:2.1 / 1;overflow:hidden;isolation:isolate;color:var(--pj-art-ink);background:radial-gradient(ellipse at 20% 12%,var(--pj-art-glow),transparent 75%),radial-gradient(ellipse at 92% 90%,#3eb48915,transparent 65%),var(--pj-art-bg);border-bottom:1px solid var(--h-line);}
+.hs-projects-page .pj-art::before {content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#3eb48910 1px,transparent 1px),linear-gradient(#3eb48910 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse,#000,transparent 85%);}
+.hs-projects-page .pj-visual {display:block;width:91%;height:91%;max-height:190px;pointer-events:none;}
+.hs-projects-page .pj-shell rect {fill:var(--pj-art-shell);}
+.hs-projects-page .pj-soft {fill:currentColor;fill-opacity:.07;}
+.hs-projects-page .pj-body {display:flex;flex:1;flex-direction:column;gap:11px;padding:21px;min-width:0;}
+.hs404-site.hs-projects-page .pj-card h2 {font-size:23px;line-height:1.25;font-weight:700;}
+.hs-projects-page .pj-body p {font-size:14px;line-height:1.65;}
+.hs-projects-page .pj-tags {display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:3px 0 4px;list-style:none;}
+.hs-projects-page .pj-tags li {border:1px solid var(--h-line);border-radius:6px;padding:5px 8px;background:var(--h-soft);color:var(--h-muted);font:500 11px/1.4 ui-monospace,monospace;}
+/* Only SVG elements animate. The cards and page never move. */
+.hs-projects-page .pj-wave,.hs-projects-page .pj-bar {transform-box:fill-box;transform-origin:center;animation:pj-wave 2.2s ease-in-out infinite;}
+.hs-projects-page .pj-bar {transform-origin:center bottom;animation-duration:3.6s;}
+.hs-projects-page .pj-draw {stroke-dasharray:1;stroke-dashoffset:0;animation:pj-draw 4s ease-in-out infinite;}
+.hs-projects-page .pj-float {animation:pj-float 4s ease-in-out infinite;}
+.hs-projects-page .pj-pulse {animation:pj-pulse 3s ease-in-out infinite;}
+@keyframes pj-wave {0%,100%{transform:scaleY(.65)}50%{transform:scaleY(1)}}
+@keyframes pj-draw {0%{stroke-dashoffset:1}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+@keyframes pj-float {0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes pj-pulse {0%,100%{opacity:.4}50%{opacity:1}}
+@media(max-width:1000px){.hs-projects-page .pj-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}}
+
+
+/* Stable project reference IDs, not serial numbering. */
+.hs-projects-page .pj-project-id {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 8px;
+  border: 1px solid var(--h-line);
+  border-radius: 6px;
+  background: var(--pj-art-shell);
+  color: var(--pj-art-ink);
+  font: 600 11px/1.35 ui-monospace, SFMono-Regular, Consolas, monospace;
+  letter-spacing: .035em;
+  white-space: nowrap;
+}
+
+/* Compact project cards: only artwork, name, description and stack. */
+.hs-projects-page .pj-body {gap:12px;}
+.hs-projects-page .pj-tags {margin-top:auto;padding-top:5px;}
+@media(max-width:620px){
+  .hs404-site.hs-projects-page .pj-main{padding:24px 0 40px;}
+  .hs-projects-page .pj-grid{grid-template-columns:1fr;gap:18px;}
+  .hs-projects-page .pj-crumb{margin-bottom:24px;}
+  .hs-projects-page .pj-intro{margin-bottom:26px;}
+  .hs-projects-page .pj-intro p{font-size:15px;}
+  .hs-projects-page .pj-body{padding:18px;}
+}
+@media(prefers-reduced-motion:reduce){
+  .hs-projects-page .pj-visual *{animation:none!important;transform:none!important;stroke-dashoffset:0!important;}
+  .hs-projects-page .pj-card{transition:none!important;}
+}
