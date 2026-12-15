@@ -5,33 +5,31 @@ node_modules/
 .next/
 out/
 build/
-next-env.d.ts
+.vercel/
 
 # Environment variables
 .env
 .env.*
 !.env.example
+!.env.workspace.example
 
 # TypeScript
 *.tsbuildinfo
+next-env.d.ts
 
 # Logs
 *.log
-npm-debug.log*
 
-# Deployment
-.vercel/
+# Testing
+coverage/
 
 # Operating system
 .DS_Store
 Thumbs.db
 
-# Old project backups
-app_backup/
-hs404_old/
-hs404/
-.env
-.env.*
-!.env.example
-!.env.workspace.example
-New-Item -ItemType Directory -Path frontend -Force
+# IDE
+.vscode/
+.idea/
+
+# Supabase temporary files
+supabase/.temp/
