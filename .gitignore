@@ -34,3 +34,4 @@ hs404/
 .env.*
 !.env.example
 !.env.workspace.example
+New-Item -ItemType Directory -Path frontend -Force
