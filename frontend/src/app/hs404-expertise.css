@@ -1,9 +1,9 @@
 /* HS404 Expertise: isolated styles, existing site theme tokens */
 .hs404-site .hs-expertise {
-  --ex-mint: #7ae4be;
-  --ex-panel: #192b23;
-  --ex-cta: #7ae4be;
-  --ex-cta-text: #142d24;
+  --ex-mint: #ff7959;
+  --ex-panel: #30241e;
+  --ex-cta: #ff7959;
+  --ex-cta-text: #27211d;
   padding: clamp(56px, 7vw, 104px) 0;
   position: relative;
   isolation: isolate;
@@ -12,9 +12,9 @@
   background: radial-gradient(ellipse at 80% 0%, color-mix(in srgb, var(--ex-mint) 7%, transparent), transparent 48%);
 }
 :root[data-theme="light"] .hs404-site .hs-expertise {
-  --ex-mint: #237a5b;
-  --ex-panel: #e0f0e8;
-  --ex-cta: #237a5b;
+  --ex-mint: #b93820;
+  --ex-panel: #ede3d2;
+  --ex-cta: #b93820;
   --ex-cta-text: #fff;
 }
 .hs-expertise .ex-kicker { display: flex; align-items: center; gap: 10px; color: var(--ex-mint); font: 650 11px ui-monospace, monospace; letter-spacing: .15em; }

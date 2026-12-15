@@ -223,7 +223,7 @@ export default function ProjectsPage() {
           <div className="h-footer-grid">
             <div><Link href="/" className="h-brand"><Image src="/images/logo/hs404-navbar-logo.webp" alt="" width={32} height={38}/><span>HS<b>404</b></span></Link><p>Ideas Without Expensive Exceptions.</p><small>Independent student-led digital studio.</small></div>
             <div><h3>Explore</h3><Link href="/services">Services</Link><Link href="/projects">Projects</Link><Link href="/#about">Founders</Link></div>
-            <div><h3>Get started</h3><Link href="/#estimate">Budget estimator</Link><Link href="/#contact">Project enquiry</Link><Link href="/sign-in">Client sign in</Link></div>
+            <div><h3>Get started</h3><Link href="/#estimate">Budget estimator</Link><Link href="/#contact">Project enquiry</Link></div>
           </div>
           <div className="h-footer-bottom"><span>© HS404. All rights reserved.</span><a href="#main">Back to top ↑</a></div>
         </div>

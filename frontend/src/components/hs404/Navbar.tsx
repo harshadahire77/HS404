@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Show, SignInButton, UserButton } from "@clerk/nextjs";
+
 import { ArrowUpRight, ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import "../../app/hs404-mega-navbar.css";
@@ -91,7 +91,7 @@ export default function Navbar() {
                 <div className="hm-panel">
                   <span className="hm-eyebrow">EXPLORE / {item.label}</span>
                   <div className="hm-links">{item.items.map(sub => (
-                    <Link href={hrefFor(sub.id)} key={sub.id} onClick={close}>
+                    <Link href={sub.id === "faq" ? "/faq" : hrefFor(sub.id)} key={sub.id} onClick={close}>
                       <div><strong>{sub.title}</strong><small>{sub.description}</small></div><ArrowUpRight size={14} />
                     </Link>
                   ))}</div>
@@ -102,8 +102,8 @@ export default function Navbar() {
         </nav>
         <div className="h-nav-actions">
           <button type="button" className="h-icon-btn" onClick={toggleTheme} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}>{dark ? <Sun size={19} /> : <Moon size={19} />}</button>
-          <Show when="signed-out"><SignInButton mode="modal" fallbackRedirectUrl="/" signUpFallbackRedirectUrl="/"><button type="button" className="h-btn h-sign" onClick={close}>Sign in</button></SignInButton></Show>
-          <Show when="signed-in"><Link href="/dashboard" className="h-dashboard" onClick={close}>Dashboard</Link><UserButton /></Show>
+          
+          
           <button type="button" className="h-icon-btn h-menu" onClick={() => { setOpen(v => !v); setActive(null); }} aria-expanded={open} aria-controls="hs404-mobile-menu" aria-label={open ? "Close menu" : "Open menu"}>{open ? <X size={22} /> : <Menu size={22} />}</button>
         </div>
       </div>
@@ -112,7 +112,7 @@ export default function Navbar() {
         <Link href="/start-project" onClick={close}>Start a project</Link>
         <Link href="/#estimate" onClick={close}>Budget estimator</Link>
         <Link href="/#pricing" onClick={close}>Pricing</Link>
-        <Show when="signed-in"><Link href="/dashboard" onClick={close}>Dashboard</Link></Show>
+        
       </nav>
     </header>
   );

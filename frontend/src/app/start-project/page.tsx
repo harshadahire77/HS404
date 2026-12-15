@@ -1,53 +1,197 @@
+
 import type { Metadata } from "next";
 import Link from "next/link";
-import Image from "next/image";
-import { ChevronRight } from "lucide-react";
+
+import {
+  ArrowUpRight,
+  Calculator,
+  ChevronRight,
+  ClipboardList,
+  MessageSquare,
+  ShieldCheck,
+  Sparkles,
+} from "lucide-react";
+
 import Navbar from "@/components/hs404/Navbar";
+import PremiumFooter from "@/components/hs404/PremiumFooter";
 import ProjectEnquiry from "./ProjectEnquiry";
+
 import "../hs404-homepage.css";
 import "./start-project.css";
 
 export const metadata: Metadata = {
   title: "Start a Project | HS404",
-  description: "Tell HS404 about your project, requirements and budget.",
+  description:
+    "Share your project requirements with HS404. Explore development services, discuss your budget and request a custom quotation.",
 };
+
+const process = [
+  {
+    icon: ClipboardList,
+    title: "Share your requirements",
+    description:
+      "Tell us about your idea, features and expected outcome.",
+  },
+  {
+    icon: MessageSquare,
+    title: "Discuss your project",
+    description:
+      "We review your requirements and discuss a suitable approach.",
+  },
+  {
+    icon: Calculator,
+    title: "Receive a custom quotation",
+    description:
+      "We propose a scope, timeline and project-specific budget.",
+  },
+];
 
 export default function StartProjectPage() {
   return (
     <div className="hs404-site hs-start-project">
-      <a className="h-skip" href="#main">Skip to content</a>
+
+      <a className="h-skip" href="#main">
+        Skip to content
+      </a>
+
       <Navbar />
+
       <main id="main" className="h-wrap stp-main">
-        <nav className="stp-breadcrumb" aria-label="Breadcrumb">
-          <Link href="/">Home</Link><ChevronRight size={14} aria-hidden="true" />
-          <span aria-current="page">Start a project</span>
+
+        <nav
+          className="stp-breadcrumb"
+          aria-label="Breadcrumb"
+        >
+          <Link href="/">Home</Link>
+
+          <ChevronRight
+            size={14}
+            aria-hidden="true"
+          />
+
+          <span aria-current="page">
+            Start a project
+          </span>
         </nav>
-        <div className="h-planner-grid stp-grid">
-          <div className="stp-intro">
-            <span className="h-kicker">PROJECT ENQUIRY</span>
-            <h1>Tell us what you&apos;re <em>imagining.</em></h1>
-            <p className="h-lead">Share your requirements, budget and any existing references. No account required.</p>
-            <p className="h-small">We use your contact details to respond to your enquiry. Please do not include passwords or sensitive information.</p>
-            <div className="stp-note">
-              <h2>Not sure about the budget?</h2>
-              <p>Explore our preliminary estimator before submitting your requirements.</p>
-              <Link className="stp-link" href="/#estimate">Estimate your budget →</Link>
+
+        <div className="stp-grid">
+
+          {/* PROJECT INTRODUCTION */}
+
+          <aside className="stp-intro">
+
+            <span className="stp-kicker">
+              <Sparkles size={14} aria-hidden="true" />
+              PROJECT ENQUIRY
+            </span>
+
+            <h1>
+              Every great project starts with{" "}
+              <em>a conversation.</em>
+            </h1>
+
+            <p className="stp-lead">
+              Whether you have a complete project plan
+              or just an initial idea, we are here to
+              help turn your vision into a purposeful
+              digital solution.
+            </p>
+
+            <div className="stp-trust">
+              <span>
+                <ShieldCheck size={16} />
+                No account required
+              </span>
+
+              <span>
+                <ShieldCheck size={16} />
+                Custom quotation
+              </span>
             </div>
-            <p className="h-tagline">Ideas Without Expensive Exceptions.</p>
-          </div>
+
+            {/* WHAT HAPPENS NEXT */}
+
+            <div className="stp-process">
+
+              <h2>What happens next?</h2>
+
+              <div className="stp-process-list">
+
+                {process.map((item, index) => {
+                  const Icon = item.icon;
+
+                  return (
+                    <div
+                      className="stp-process-item"
+                      key={item.title}
+                    >
+                      <div className="stp-process-icon">
+                        <Icon
+                          size={20}
+                          strokeWidth={1.7}
+                          aria-hidden="true"
+                        />
+                      </div>
+
+                      <div>
+                        <small>
+                          STEP 0{index + 1}
+                        </small>
+
+                        <h3>{item.title}</h3>
+
+                        <p>{item.description}</p>
+                      </div>
+                    </div>
+                  );
+                })}
+
+              </div>
+            </div>
+
+            {/* BUDGET ESTIMATOR */}
+
+            <div className="stp-estimator">
+
+              <div className="stp-estimator-icon">
+                <Calculator
+                  size={23}
+                  aria-hidden="true"
+                />
+              </div>
+
+              <div>
+                <h3>Not sure about the budget?</h3>
+
+                <p>
+                  Explore an indicative estimate
+                  before submitting your enquiry.
+                </p>
+
+                <Link href="/#estimate">
+                  Estimate your budget
+                  <ArrowUpRight size={15} />
+                </Link>
+              </div>
+
+            </div>
+
+            <p className="stp-tagline">
+              Ideas Without Expensive Exceptions.
+            </p>
+
+          </aside>
+
+          {/* MULTI-STEP ENQUIRY FORM */}
+
           <ProjectEnquiry />
+
         </div>
+
       </main>
-      <footer className="h-footer">
-        <div className="h-wrap">
-          <div className="h-footer-grid">
-            <div><Link href="/" className="h-brand"><Image src="/images/logo/hs404-navbar-logo.webp" alt="" width={32} height={38}/><span>HS<b>404</b></span></Link><p>Ideas Without Expensive Exceptions.</p><small>Independent student-led digital studio.</small></div>
-            <div><h3>Explore</h3><Link href="/services">Services</Link><Link href="/projects">Projects</Link><Link href="/#about">Founders</Link></div>
-            <div><h3>Get started</h3><Link href="/#estimate">Budget estimator</Link><Link href="/start-project">Project enquiry</Link><Link href="/sign-in">Client sign in</Link></div>
-          </div>
-          <div className="h-footer-bottom"><span>© HS404. All rights reserved.</span><a href="#main">Back to top ↑</a></div>
-        </div>
-      </footer>
+
+      <PremiumFooter />
+
     </div>
   );
 }

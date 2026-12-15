@@ -3,20 +3,18 @@
 
 import Navbar from "./Navbar";
 import Hero from "./Hero";
+import TechMarquee from "./TechMarquee";
 import Expertise from "./Expertise";
 import Portfolio from "./Portfolio";
+import DevelopmentProcess from "./DevelopmentProcess";
 import useProjectPlanner from "./ProjectPlanner";
+import FlexiblePricing from "./FlexiblePricing";
+import MeetFounders from "./MeetFounders";
+import ClientTestimonials from "./ClientTestimonials";
+import FinalCallToAction from "./FinalCallToAction";
+import PremiumFooter from "./PremiumFooter";
 
-import {
-  TechMarquee,
-  WhyChoose,
-  Process,
-  Pricing,
-  Founders,
-  FAQ,
-  FinalCTA,
-  Footer,
-} from "./Sections";
+import { WhyChoose } from "./Sections";
 
 export default function Homepage() {
   const { estimateSection } = useProjectPlanner();
@@ -28,48 +26,35 @@ export default function Homepage() {
         Skip to content
       </a>
 
-      {/* Navigation */}
       <Navbar />
 
       <main id="main">
 
-        {/* Cinematic Hero */}
         <Hero />
 
-        {/* Technology Toolkit */}
         <TechMarquee />
 
-        {/* Advanced Animated Expertise */}
         <Expertise />
 
-        {/* Why Choose HS404 */}
         <WhyChoose />
 
-        {/* Featured Projects */}
         <Portfolio />
 
-        {/* Development Process */}
-        <Process />
+        <DevelopmentProcess />
 
-        {/* Smart Budget Estimator */}
         {estimateSection}
 
-        {/* Flexible Pricing */}
-        <Pricing />
+        <FlexiblePricing />
 
-        {/* Meet the Founders */}
-        <Founders />
+        <MeetFounders />
 
-        {/* Frequently Asked Questions */}
-        <FAQ />
+        <ClientTestimonials />
 
-        {/* Final Call to Action */}
-        <FinalCTA />
+        <FinalCallToAction />
 
       </main>
 
-      {/* Website Footer */}
-      <Footer />
+      <PremiumFooter />
 
     </div>
   );

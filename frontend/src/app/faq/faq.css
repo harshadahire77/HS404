@@ -1,0 +1,89 @@
+
+/* ==========================================
+   HS404 — FREQUENTLY ASKED QUESTIONS PAGE
+========================================== */
+
+.hs404-site.hs404-faq-page {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  color: var(--h-text);
+  background: var(--h-bg);
+}
+
+/* MAIN PAGE */
+
+.hs404-faq-main {
+  position: relative;
+
+  flex: 1;
+
+  width: 100%;
+
+  padding: 24px 0 40px;
+
+  isolation: isolate;
+}
+
+/* AMBIENT BACKGROUND */
+
+.hs404-faq-main::before {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: 450px;
+
+  content: "";
+
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(255, 121, 89, 0.06),
+      transparent 70%
+    );
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* LIGHT THEME */
+
+:root[data-theme="light"]
+.hs404-faq-main::before {
+  background:
+    radial-gradient(
+      ellipse at 50% 0%,
+      rgba(238, 73, 41, 0.08),
+      transparent 70%
+    );
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .hs404-faq-main {
+    padding: 18px 0 30px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .hs404-faq-main {
+    padding: 10px 0 24px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .hs404-faq-page {
+    scroll-behavior: auto;
+  }
+}

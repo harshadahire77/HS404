@@ -103,11 +103,11 @@ body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;l
 /* HS404 — Mint Green × Pearl White */
 :root[data-theme="light"] {
   color-scheme: light;
-  --bg: #F2F8F5; --panel: #FFFFFF; --line: #CDE5DA;
-  --text: #142D24; --muted: #49675B; --red: #237A5B;
-  --white: #F2F8F5; --soft: #DCEFE6; --input: #FFFFFF;
-  --button-bg: #3EB489; --button-text: #092A20;
-  --button-hover: #68C7A3; --glow: #DCEFE6; --mock: #CDE5DA;
+  --bg: #faf6ee; --panel: #FFFFFF; --line: #d9cbb9;
+  --text: #27211d; --muted: #6b5e52; --red: #b93820;
+  --white: #faf6ee; --soft: #e1d5bf; --input: #FFFFFF;
+  --button-bg: #ee4929; --button-text: #21140e;
+  --button-hover: #ee4929; --glow: #e1d5bf; --mock: #d9cbb9;
 }
 :root[data-theme="light"] body {
   background: var(--bg);
@@ -197,3 +197,17 @@ body{background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;l
   --glow: #242424;
   --mock: #383838;
 }
+/* HS404 Rounded Logo */
+
+img[src*="hs404-navbar-logo.webp"],
+img[src*="hs404-logo.webp"] {
+    width: 48px !important;
+    height: 48px !important;
+    aspect-ratio: 1 / 1 !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+

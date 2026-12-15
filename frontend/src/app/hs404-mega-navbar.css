@@ -15,6 +15,1053 @@
 .hs404-site .hm-navbar .hm-links a:hover,.hs404-site .hm-navbar .hm-links a:focus-visible {background:var(--h-soft);}
 .hs404-site .hm-navbar .hm-links strong {display:block;font-size:13px;font-weight:650;color:var(--h-text);line-height:1.4;}
 .hs404-site .hm-navbar .hm-links small {display:block;font-size:11px;line-height:1.5;margin-top:4px;color:var(--h-muted);}
-.hs404-site .hm-navbar .hm-links svg {flex-shrink:0;color:#3eb489;margin-top:3px;}
+.hs404-site .hm-navbar .hm-links svg {flex-shrink:0;color:#ee4929;margin-top:3px;}
 @media(max-width:1100px){.hs404-site .hm-navbar .h-nav-links{display:none}.hs404-site .hm-navbar .h-menu{display:grid}}
 @media(prefers-reduced-motion:reduce){.hs404-site .hm-navbar .hm-trigger svg{transition:none}}
+
+/* ==================================================
+   HS404 — PUBLIC NAVBAR
+   PROJECT CTA & RESPONSIVE NAVIGATION
+================================================== */
+
+/* ==========================================
+   START A PROJECT BUTTON
+========================================== */
+
+.hs404-site .hs-nav-project-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  gap: 8px;
+
+  min-height: 36px;
+
+  padding: 9px 17px;
+
+  color: #27211d;
+  background: #ff7959;
+
+  border: 1px solid transparent;
+  border-radius: 100px;
+
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.3;
+
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition:
+    background 250ms ease,
+    box-shadow 250ms ease,
+    color 250ms ease;
+}
+
+/* ==========================================
+   LIGHT THEME
+========================================== */
+
+:root[data-theme="light"]
+.hs404-site .hs-nav-project-btn {
+  color: #21140e;
+  background: #ee4929;
+}
+
+/* ==========================================
+   PREMIUM BUTTON HOVER
+========================================== */
+
+.hs404-site .hs-nav-project-btn:hover {
+  background: #ffc087;
+
+  box-shadow:
+    0 0 20px rgba(255, 121, 89, 0.18);
+}
+
+:root[data-theme="light"]
+.hs404-site .hs-nav-project-btn:hover {
+  background: #ee4929;
+
+  box-shadow:
+    0 0 20px rgba(238, 73, 41, 0.15);
+}
+
+.hs-nav-project-btn > svg {
+  flex-shrink: 0;
+
+  transition: transform 250ms ease;
+}
+
+.hs-nav-project-btn:hover > svg {
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================
+   DROPDOWN LINK ANIMATION
+========================================== */
+
+.hs404-site .hm-navbar .hm-links a {
+  transition:
+    background 220ms ease,
+    color 220ms ease;
+}
+
+.hs404-site .hm-navbar .hm-links a svg {
+  transition: transform 220ms ease;
+}
+
+.hs404-site .hm-navbar .hm-links a:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.hs404-site .hm-navbar .hm-dropdown[hidden] {
+  display: none !important;
+}
+
+/* ==========================================
+   MOBILE MENU VISIBILITY
+========================================== */
+
+.hs404-site .hm-navbar .h-mobile-nav[hidden] {
+  display: none !important;
+}
+
+/* ==========================================
+   MOBILE PROJECT CTA
+========================================== */
+
+.hs404-site .hm-navbar .hs-mobile-project-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-top: 13px;
+  padding: 12px 18px;
+
+  color: #27211d;
+  background: #ff7959;
+
+  border: 0;
+  border-radius: 10px;
+
+  font-size: 13px;
+  font-weight: 650;
+
+  text-decoration: none;
+
+  transition: background 250ms ease;
+}
+
+:root[data-theme="light"]
+.hs404-site .hm-navbar .hs-mobile-project-btn {
+  color: #21140e;
+  background: #ee4929;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.hs404-site .hm-navbar a:focus-visible,
+.hs404-site .hm-navbar button:focus-visible {
+  outline: 2px solid #ee4929;
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   DESKTOP NAVIGATION
+========================================== */
+
+@media (min-width: 1101px) {
+
+  .hs404-site .hm-navbar .h-mobile-nav {
+    display: none !important;
+  }
+
+}
+
+/* ==========================================
+   TABLET NAVIGATION
+========================================== */
+
+@media (max-width: 1100px) {
+
+  .hs404-site .hm-navbar .h-nav-inner {
+    grid-template-columns: 1fr auto;
+  }
+
+  .hs404-site .hm-navbar .h-nav-links {
+    display: none;
+  }
+
+  .hs404-site .hm-navbar .h-menu {
+    display: grid;
+  }
+
+  .hs404-site .hm-navbar
+  .h-mobile-nav:not([hidden]) {
+    display: block;
+
+    max-height: 70dvh;
+
+    padding: 8px 24px 18px;
+
+    overflow-y: auto;
+
+    scrollbar-width: thin;
+  }
+
+}
+
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+@media (max-width: 600px) {
+
+  /* Keep navbar clean on smaller screens.
+     Project CTA remains inside the mobile menu. */
+
+  .hs404-site .hm-navbar .hs-nav-project-btn {
+    display: none;
+  }
+
+  .hs404-site .hm-navbar
+  .h-mobile-nav:not([hidden]) {
+    padding: 6px 18px 16px;
+  }
+
+  .hs404-site .hm-navbar .h-nav-actions {
+    gap: 8px;
+  }
+
+  .hs404-site .hm-navbar .h-icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hs404-site .hm-navbar .h-mobile-nav > a {
+    font-size: 13px;
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hs-nav-project-btn,
+  .hs-nav-project-btn svg,
+  .hs-mobile-project-btn,
+  .hm-links a,
+  .hm-links a svg {
+    transition: none !important;
+  }
+
+  .hs-nav-project-btn:hover svg,
+  .hm-links a:hover svg {
+    transform: none !important;
+  }
+
+}
+
+/* ==================================================
+   HS404 — PREMIUM PUBLIC NAVBAR
+   FLOATING GLASS NAVIGATION
+================================================== */
+
+.hs404-site .hnv-navbar {
+  --nv-bg: rgba(20, 20, 20, 0.86);
+  --nv-panel: #191919;
+
+  --nv-text: #f5f5f5;
+  --nv-muted: #a3a3a3;
+
+  --nv-accent: #ff7959;
+  --nv-rgb: 122, 228, 190;
+
+  --nv-line: rgba(255, 255, 255, 0.09);
+  --nv-hover: rgba(255, 255, 255, 0.045);
+
+  --nv-button: #ff7959;
+  --nv-button-text: #27211d;
+
+  position: sticky;
+
+  top: 12px;
+
+  z-index: 1000;
+
+  box-sizing: border-box;
+
+  width: calc(100% - 48px);
+  max-width: 1280px;
+
+  margin: 12px auto 0;
+
+  color: var(--nv-text);
+  background: var(--nv-bg);
+
+  border: 1px solid var(--nv-line);
+  border-radius: 100px;
+
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.12);
+
+  transition:
+    background 250ms ease,
+    border-color 250ms ease,
+    box-shadow 250ms ease;
+}
+
+/* ==========================================
+   LIGHT THEME
+========================================== */
+
+:root[data-theme="light"]
+.hs404-site .hnv-navbar {
+  --nv-bg: rgba(250, 246, 238, 0.88);
+  --nv-panel: #ffffff;
+
+  --nv-text: #27211d;
+  --nv-muted: #6b5e52;
+
+  --nv-accent: #b93820;
+  --nv-rgb: 35, 122, 91;
+
+  --nv-line: rgba(185, 56, 32, 0.13);
+  --nv-hover: rgba(185, 56, 32, 0.055);
+
+  --nv-button: #ee4929;
+  --nv-button-text: #21140e;
+
+  box-shadow:
+    0 8px 30px rgba(185, 56, 32, 0.07);
+}
+
+/* ==========================================
+   NAVBAR INNER LAYOUT
+========================================== */
+
+.hnv-inner {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    auto
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 20px;
+
+  min-height: 56px;
+  padding: 7px 19px;
+}
+
+/* ==========================================
+   HS404 BRAND LOGO
+========================================== */
+
+.hnv-brand {
+  display: inline-flex;
+  align-items: center;
+
+  justify-self: start;
+
+  gap: 9px;
+
+  color: var(--nv-text);
+
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hnv-logo {
+  display: block;
+
+  width: 36px;
+  height: 36px;
+
+  object-fit: contain;
+
+  flex-shrink: 0;
+
+  transition: transform 300ms ease;
+}
+
+.hnv-brand > span {
+  font-size: 25px;
+  font-weight: 750;
+
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.hnv-brand em {
+  color: var(--nv-accent);
+
+  font-style: normal;
+}
+
+.hnv-brand:hover .hnv-logo {
+  transform: rotate(-5deg);
+}
+
+/* ==========================================
+   DESKTOP NAVIGATION
+========================================== */
+
+.hnv-desktop {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 24px;
+}
+
+.hnv-nav-link,
+.hnv-text-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  padding: 7px 0;
+
+  color: var(--nv-muted);
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+
+  line-height: 1.5;
+
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition: color 220ms ease;
+}
+
+.hnv-nav-link:hover,
+.hnv-text-trigger:hover {
+  color: var(--nv-text);
+}
+
+/* ==========================================
+   DROPDOWN TRIGGER
+========================================== */
+
+.hnv-dropdown-item {
+  position: relative;
+}
+
+.hnv-trigger-group {
+  display: flex;
+  align-items: center;
+
+  gap: 3px;
+}
+
+.hnv-dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  min-height: 30px;
+
+  padding: 4px;
+
+  color: var(--nv-muted);
+  background: transparent;
+
+  border: 0;
+  border-radius: 5px;
+
+  font: inherit;
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: color 220ms ease;
+}
+
+.hnv-dropdown-trigger:hover {
+  color: var(--nv-text);
+}
+
+.hnv-dropdown-trigger svg {
+  flex-shrink: 0;
+
+  transition: transform 250ms ease;
+}
+
+.hnv-dropdown-trigger[aria-expanded="true"] {
+  color: var(--nv-accent);
+}
+
+.hnv-dropdown-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+/* ==========================================
+   PREMIUM DROPDOWN PANEL
+========================================== */
+
+.hnv-dropdown {
+  position: absolute;
+
+  top: 100%;
+  left: 50%;
+
+  z-index: 1010;
+
+  width: 345px;
+  max-width: calc(100vw - 32px);
+
+  padding-top: 16px;
+
+  transform: translateX(-50%);
+}
+
+.hnv-dropdown[hidden] {
+  display: none !important;
+}
+
+.hnv-panel {
+  padding: 15px;
+
+  color: var(--nv-text);
+  background: var(--nv-panel);
+
+  border: 1px solid var(--nv-line);
+  border-radius: 16px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.22);
+
+  animation:
+    hnv-dropdown-enter
+    220ms ease both;
+}
+
+:root[data-theme="light"] .hnv-panel {
+  box-shadow:
+    0 18px 55px rgba(185, 56, 32, 0.12);
+}
+
+@keyframes hnv-dropdown-enter {
+  from {
+    opacity: 0;
+    translate: 0 7px;
+  }
+
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* ==========================================
+   DROPDOWN LABEL
+========================================== */
+
+.hnv-panel-label {
+  display: block;
+
+  padding: 3px 9px 12px;
+
+  color: var(--nv-accent);
+
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.1em;
+
+  text-transform: uppercase;
+}
+
+/* ==========================================
+   DROPDOWN NAVIGATION LINKS
+========================================== */
+
+.hnv-dropdown-links {
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.hnv-dropdown-links > a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 14px;
+
+  padding: 11px 10px;
+
+  color: var(--nv-text);
+
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  transition:
+    background 220ms ease,
+    border-color 220ms ease;
+}
+
+.hnv-dropdown-links > a > div {
+  min-width: 0;
+}
+
+.hnv-dropdown-links strong {
+  display: block;
+
+  margin-bottom: 4px;
+
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.hnv-dropdown-links small {
+  display: block;
+
+  color: var(--nv-muted);
+
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.hnv-dropdown-links > a > svg {
+  flex-shrink: 0;
+
+  color: var(--nv-accent);
+
+  opacity: 0.7;
+
+  transition:
+    opacity 220ms ease,
+    transform 220ms ease;
+}
+
+.hnv-dropdown-links > a:hover {
+  background: var(--nv-hover);
+
+  border-color: var(--nv-line);
+}
+
+.hnv-dropdown-links > a:hover > svg {
+  opacity: 1;
+
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================
+   RIGHT SIDE ACTIONS
+========================================== */
+
+.hnv-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  min-width: 0;
+}
+
+/* ==========================================
+   THEME AND MENU BUTTONS
+========================================== */
+
+.hnv-icon-button {
+  display: inline-grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  width: 35px;
+  height: 35px;
+
+  padding: 0;
+
+  color: var(--nv-text);
+  background: transparent;
+
+  border: 1px solid var(--nv-line);
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    background 220ms ease,
+    color 220ms ease,
+    border-color 220ms ease;
+}
+
+.hnv-icon-button:hover {
+  color: var(--nv-accent);
+
+  background: var(--nv-hover);
+
+  border-color:
+    rgba(var(--nv-rgb), 0.3);
+}
+
+.hnv-icon-button svg {
+  transition: transform 300ms ease;
+}
+
+.hnv-icon-button:hover svg {
+  transform: rotate(8deg);
+}
+
+/* ==========================================
+   START A PROJECT BUTTON
+========================================== */
+
+.hs404-site .hnv-project-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  gap: 8px;
+
+  min-height: 36px;
+
+  padding: 9px 16px;
+
+  color: var(--nv-button-text);
+  background: var(--nv-button);
+
+  border: 1px solid transparent;
+  border-radius: 100px;
+
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  white-space: nowrap;
+  text-decoration: none;
+
+  transition:
+    background 250ms ease,
+    box-shadow 250ms ease;
+}
+
+.hs404-site .hnv-project-button:hover {
+  background: #ffc087;
+
+  box-shadow:
+    0 0 22px rgba(var(--nv-rgb), 0.18);
+}
+
+:root[data-theme="light"]
+.hs404-site .hnv-project-button:hover {
+  background: #ee4929;
+}
+
+.hnv-project-button svg {
+  flex-shrink: 0;
+
+  transition: transform 250ms ease;
+}
+
+.hnv-project-button:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================
+   MOBILE MENU DEFAULT
+========================================== */
+
+.hnv-menu-toggle,
+.hnv-mobile-nav {
+  display: none;
+}
+
+.hnv-mobile-nav[hidden],
+.hnv-mobile-submenu[hidden] {
+  display: none !important;
+}
+
+/* ==========================================
+   MOBILE MENU LINK STYLING
+========================================== */
+
+.hnv-mobile-link,
+.hnv-mobile-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+
+  width: 100%;
+
+  padding: 12px 10px;
+
+  color: var(--nv-text);
+  background: transparent;
+
+  border: 0;
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.5;
+
+  text-align: left;
+  text-decoration: none;
+
+  cursor: pointer;
+}
+
+.hnv-mobile-link:hover,
+.hnv-mobile-trigger:hover {
+  background: var(--nv-hover);
+}
+
+.hnv-mobile-trigger svg {
+  transition: transform 250ms ease;
+}
+
+.hnv-mobile-trigger[aria-expanded="true"] {
+  color: var(--nv-accent);
+}
+
+.hnv-mobile-trigger[aria-expanded="true"] svg {
+  transform: rotate(180deg);
+}
+
+/* MOBILE SUBMENU */
+
+.hnv-mobile-submenu {
+  display: flex;
+  flex-direction: column;
+
+  gap: 3px;
+
+  margin: 0 10px 7px;
+  padding-left: 12px;
+
+  border-left: 1px solid var(--nv-line);
+}
+
+.hnv-mobile-submenu > a {
+  display: block;
+
+  padding: 8px 10px;
+
+  color: var(--nv-muted);
+
+  border-radius: 6px;
+
+  font-size: 12px;
+  line-height: 1.5;
+
+  text-decoration: none;
+}
+
+.hnv-mobile-submenu > a:hover {
+  color: var(--nv-accent);
+
+  background: var(--nv-hover);
+}
+
+/* ==========================================
+   MOBILE PROJECT CTA
+========================================== */
+
+.hs404-site .hnv-mobile-project {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-top: 12px;
+  padding: 13px 18px;
+
+  color: var(--nv-button-text);
+  background: var(--nv-button);
+
+  border-radius: 9px;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+/* ==========================================
+   KEYBOARD ACCESSIBILITY
+========================================== */
+
+.hnv-navbar a:focus-visible,
+.hnv-navbar button:focus-visible {
+  outline: 2px solid var(--nv-accent);
+  outline-offset: 4px;
+}
+
+/* ==========================================
+   SMALL DESKTOP
+========================================== */
+
+@media (max-width: 1250px) {
+  .hnv-inner {
+    gap: 12px;
+
+    padding-inline: 15px;
+  }
+
+  .hnv-desktop {
+    gap: 17px;
+  }
+
+  .hnv-nav-link,
+  .hnv-text-trigger {
+    font-size: 13px;
+  }
+
+  .hnv-brand > span {
+    font-size: 23px;
+  }
+
+  .hnv-project-button {
+    padding-inline: 13px;
+  }
+}
+
+/* ==========================================
+   TABLET AND MOBILE MENU
+========================================== */
+
+@media (max-width: 1100px) {
+  .hs404-site .hnv-navbar {
+    width: calc(100% - 32px);
+
+    border-radius: 24px;
+  }
+
+  .hnv-inner {
+    grid-template-columns:
+      minmax(0, 1fr) auto;
+  }
+
+  .hnv-desktop {
+    display: none;
+  }
+
+  .hnv-menu-toggle {
+    display: inline-grid;
+  }
+
+  .hnv-mobile-nav:not([hidden]) {
+    display: block;
+
+    max-height: 70dvh;
+
+    margin: 0 12px 10px;
+    padding: 10px 4px 5px;
+
+    border-top: 1px solid var(--nv-line);
+
+    overflow-y: auto;
+    overscroll-behavior: contain;
+
+    scrollbar-width: thin;
+
+    animation:
+      hnv-dropdown-enter
+      220ms ease both;
+  }
+}
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+========================================== */
+
+@media (max-width: 600px) {
+  .hs404-site .hnv-navbar {
+    top: 8px;
+
+    width: calc(100% - 24px);
+
+    margin-top: 8px;
+
+    border-radius: 20px;
+  }
+
+  .hnv-inner {
+    min-height: 53px;
+
+    padding: 7px 12px;
+  }
+
+  .hnv-logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .hnv-brand > span {
+    font-size: 22px;
+  }
+
+  .hnv-actions {
+    gap: 8px;
+  }
+
+  .hnv-icon-button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .hs404-site .hnv-project-button {
+    display: none;
+  }
+
+  .hnv-mobile-link,
+  .hnv-mobile-trigger {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .hnv-navbar *,
+  .hnv-navbar *::before,
+  .hnv-navbar *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .hnv-brand:hover .hnv-logo,
+  .hnv-icon-button:hover svg,
+  .hnv-project-button:hover svg,
+  .hnv-dropdown-links > a:hover > svg {
+    transform: none;
+  }
+}

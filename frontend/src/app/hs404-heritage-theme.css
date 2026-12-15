@@ -1,0 +1,551 @@
+/* =====================================================
+   HS404 — HERITAGE TECH EDITION
+   Vintage Beige × Burnt Orange × Carbon Black
+===================================================== */
+
+/* =====================================================
+   01. DARK MODE
+===================================================== */
+
+:root {
+  --heritage-bg: #121212;
+  --heritage-card: #1e1b19;
+  --heritage-surface: #29231f;
+  --heritage-text: #f1e7d8;
+  --heritage-muted: #b7aa99;
+  --heritage-border: #40352d;
+
+  --heritage-primary: #ee4929;
+  --heritage-accent: #ff7959;
+  --heritage-secondary: #c79062;
+  --heritage-button-text: #121212;
+
+  --heritage-nav: rgba(30, 27, 25, 0.94);
+
+  --heritage-glow: rgba(238, 73, 41, 0.16);
+  --heritage-soft: rgba(238, 73, 41, 0.09);
+
+  --heritage-shadow:
+    0 18px 60px rgba(0, 0, 0, 0.25);
+
+  color-scheme: dark;
+}
+
+/* =====================================================
+   02. LIGHT MODE
+===================================================== */
+
+:root[data-theme="light"],
+:root.light {
+  --heritage-bg: #faf6ee;
+  --heritage-card: #fffdf8;
+  --heritage-surface: #ede3d2;
+  --heritage-text: #27211d;
+  --heritage-muted: #6b5e52;
+  --heritage-border: #d9cbb9;
+
+  --heritage-primary: #ee4929;
+  --heritage-accent: #b93820;
+  --heritage-secondary: #947151;
+  --heritage-button-text: #21140e;
+
+  --heritage-nav: rgba(225, 213, 191, 0.94);
+
+  --heritage-glow: rgba(238, 73, 41, 0.12);
+  --heritage-soft: rgba(238, 73, 41, 0.07);
+
+  --heritage-shadow:
+    0 18px 60px rgba(85, 55, 35, 0.09);
+
+  color-scheme: light;
+}
+
+/* =====================================================
+   03. GLOBAL WEBSITE COLORS
+===================================================== */
+
+:root {
+  --bg: var(--heritage-bg);
+  --panel: var(--heritage-card);
+  --text: var(--heritage-text);
+  --muted: var(--heritage-muted);
+  --line: var(--heritage-border);
+  --red: var(--heritage-primary);
+}
+
+html,
+body {
+  background-color: var(--heritage-bg) !important;
+  color: var(--heritage-text) !important;
+
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+}
+
+:root .hs404-site {
+  --h-bg: var(--heritage-bg) !important;
+  --h-card: var(--heritage-card) !important;
+  --h-soft: var(--heritage-surface) !important;
+  --h-line: var(--heritage-border) !important;
+  --h-text: var(--heritage-text) !important;
+  --h-muted: var(--heritage-muted) !important;
+  --h-accent: var(--heritage-accent) !important;
+  --h-btn: var(--heritage-primary) !important;
+  --h-btn-text: var(--heritage-button-text) !important;
+  --h-glow: var(--heritage-glow) !important;
+  --h-shadow: var(--heritage-shadow) !important;
+
+  background-color: var(--heritage-bg) !important;
+  color: var(--heritage-text) !important;
+}
+
+/* =====================================================
+   04. PREMIUM NAVBAR
+===================================================== */
+
+:root .hs404-site .h-nav,
+:root .hs404-site .hm-navbar {
+  background: var(--heritage-nav) !important;
+
+  border-color: var(--heritage-border) !important;
+
+  box-shadow:
+    0 12px 40px rgba(55, 35, 20, 0.06);
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.hs404-site .h-brand {
+  color: var(--heritage-text) !important;
+}
+
+.hs404-site .h-brand b,
+.hs404-site .h-brand strong {
+  color: var(--heritage-primary) !important;
+}
+
+.hs404-site .h-nav-links a,
+.hs404-site .hm-trigger {
+  color: var(--heritage-muted) !important;
+}
+
+.hs404-site .h-nav-links a:hover,
+.hs404-site .hm-trigger:hover {
+  color: var(--heritage-accent) !important;
+}
+
+.hs404-site .hm-panel,
+.hs404-site .h-mobile-nav {
+  background: var(--heritage-card) !important;
+  border-color: var(--heritage-border) !important;
+}
+
+.hs404-site .hm-links a:hover {
+  background: var(--heritage-soft) !important;
+}
+
+.hs404-site .hm-links svg {
+  color: var(--heritage-accent) !important;
+}
+
+/* Navbar theme toggle */
+
+.hs404-site .h-icon-btn {
+  color: var(--heritage-text) !important;
+
+  background: var(--heritage-card) !important;
+
+  border-color: var(--heritage-border) !important;
+}
+
+.hs404-site .h-icon-btn:hover {
+  color: var(--heritage-accent) !important;
+}
+
+/* =====================================================
+   05. ROUNDED BRAND LOGO
+===================================================== */
+
+img[src*="hs404-navbar-logo.webp"],
+img[src*="hs404-logo.webp"] {
+  width: 48px !important;
+  height: 48px !important;
+
+  aspect-ratio: 1 / 1;
+
+  border-radius: 50% !important;
+
+  object-fit: cover !important;
+
+  object-position: center;
+
+  flex-shrink: 0;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.hs404-site .h-brand:hover img {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+/* =====================================================
+   06. CINEMATIC HERO
+===================================================== */
+
+:root .hs404-site .hc-hero {
+  --hc-bg: var(--heritage-bg) !important;
+  --hc-ink: var(--heritage-text) !important;
+  --hc-muted: var(--heritage-muted) !important;
+
+  --hc-mint: var(--heritage-accent) !important;
+  --hc-deep: var(--heritage-surface) !important;
+
+  --hc-line: var(--heritage-border) !important;
+  --hc-grid: rgba(238, 73, 41, 0.12) !important;
+
+  --hc-primary: var(--heritage-primary) !important;
+  --hc-primary-text: var(--heritage-button-text) !important;
+
+  background-color: var(--heritage-bg) !important;
+}
+
+.hs404-site .hc-atmosphere {
+  background:
+    radial-gradient(
+      ellipse at 80% 45%,
+      var(--heritage-glow),
+      transparent 58%
+    ),
+    radial-gradient(
+      ellipse at 0% 0%,
+      var(--heritage-surface),
+      transparent 58%
+    ),
+    var(--heritage-bg) !important;
+}
+
+.hs404-site .hc-hero h1,
+.hs404-site .h-hero h1 {
+  color: var(--heritage-text) !important;
+}
+
+.hs404-site .hc-hero h1 em,
+.hs404-site .h-hero h1 em {
+  background: linear-gradient(
+    105deg,
+    var(--heritage-text) -20%,
+    var(--heritage-accent) 95%
+  ) !important;
+
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+
+  -webkit-text-fill-color: transparent;
+}
+
+.hs404-site .hc-copy > p,
+.hs404-site .h-hero .h-lead {
+  color: var(--heritage-muted) !important;
+}
+
+.hs404-site .hc-badge {
+  background: var(--heritage-soft) !important;
+
+  border-color: var(--heritage-border) !important;
+
+  color: var(--heritage-accent) !important;
+}
+
+.hs404-site .hc-live {
+  background: var(--heritage-primary) !important;
+
+  box-shadow:
+    0 0 15px var(--heritage-primary) !important;
+}
+
+.hs404-site .hc-metrics,
+.hs404-site .h-metrics {
+  border-color: var(--heritage-border) !important;
+}
+
+.hs404-site .hc-metrics strong,
+.hs404-site .h-metrics strong,
+.hs404-site .h-metrics b {
+  color: var(--heritage-accent) !important;
+}
+
+/* =====================================================
+   07. PRIMARY BUTTONS
+===================================================== */
+
+.hs404-site .h-btn:not(.h-secondary),
+.hs404-site .hc-primary {
+  background: var(--heritage-primary) !important;
+
+  color: var(--heritage-button-text) !important;
+
+  border-color: transparent !important;
+
+  box-shadow:
+    0 8px 24px rgba(238, 73, 41, 0.15);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.hs404-site .h-btn:not(.h-secondary):hover,
+.hs404-site .hc-primary:hover {
+  transform: translateY(-2px);
+
+  filter: brightness(1.08);
+
+  box-shadow:
+    0 12px 35px rgba(238, 73, 41, 0.24);
+}
+
+/* Secondary Buttons */
+
+.hs404-site .h-secondary,
+.hs404-site .hc-secondary {
+  background: transparent !important;
+
+  color: var(--heritage-text) !important;
+
+  border-color: var(--heritage-border) !important;
+}
+
+.hs404-site .h-secondary:hover,
+.hs404-site .hc-secondary:hover {
+  border-color: var(--heritage-accent) !important;
+
+  background: var(--heritage-soft) !important;
+}
+
+/* =====================================================
+   08. SECTIONS AND CARDS
+===================================================== */
+
+.hs404-site .h-section {
+  border-color: var(--heritage-border);
+}
+
+.hs404-site .h-card {
+  background-color: var(--heritage-card);
+
+  border-color: var(--heritage-border);
+}
+
+.hs404-site .h-card:hover {
+  border-color: color-mix(
+    in srgb,
+    var(--heritage-primary) 55%,
+    var(--heritage-border)
+  );
+}
+
+.hs404-site .h-kicker,
+.hs404-site .h-tagline,
+.hs404-site .h-benefit > svg {
+  color: var(--heritage-accent) !important;
+}
+
+/* =====================================================
+   09. OUR EXPERTISE
+===================================================== */
+
+:root .hs404-site .hs-expertise {
+  --ex-mint: var(--heritage-accent) !important;
+  --ex-panel: var(--heritage-surface) !important;
+  --ex-cta: var(--heritage-primary) !important;
+  --ex-cta-text: var(--heritage-button-text) !important;
+}
+
+/* =====================================================
+   10. SERVICES PAGE
+===================================================== */
+
+:root .hs404-site .sp-main {
+  --sp-mint: var(--heritage-accent) !important;
+
+  --sp-ink: #fffaf1 !important;
+
+  --sp-glow: var(--heritage-glow) !important;
+}
+
+.hs404-site .sp-primary {
+  background: var(--heritage-primary) !important;
+
+  color: var(--heritage-button-text) !important;
+
+  border-color: var(--heritage-primary) !important;
+}
+
+/* =====================================================
+   11. PROJECTS PAGE
+===================================================== */
+
+:root .hs404-site.hs-projects-page .pj-main {
+  --pj-accent: var(--heritage-accent) !important;
+
+  --pj-art-bg: var(--heritage-surface) !important;
+
+  --pj-art-ink: var(--heritage-accent) !important;
+
+  --pj-art-shell: var(--heritage-card) !important;
+
+  --pj-art-glow: var(--heritage-glow) !important;
+
+  background: radial-gradient(
+    ellipse at 87% 0%,
+    var(--heritage-glow),
+    transparent 45%
+  ) !important;
+}
+
+/* =====================================================
+   12. PROJECT ENQUIRY FORM
+===================================================== */
+
+:root .hs404-site.hs-start-project {
+  --stp-accent: var(--heritage-accent) !important;
+}
+
+:root .pe-card {
+  --pe-bg: var(--heritage-card) !important;
+
+  --pe-surface: var(--heritage-surface) !important;
+
+  --pe-input: var(--heritage-bg) !important;
+
+  --pe-text: var(--heritage-text) !important;
+
+  --pe-muted: var(--heritage-muted) !important;
+
+  --pe-line: var(--heritage-border) !important;
+
+  --pe-accent: var(--heritage-accent) !important;
+
+  --pe-soft: var(--heritage-soft) !important;
+
+  --pe-button-text: var(--heritage-button-text) !important;
+}
+
+.pe-card .pe-primary {
+  background: var(--heritage-primary) !important;
+
+  color: var(--heritage-button-text) !important;
+}
+
+.pe-card .pe-progress-fill {
+  background: linear-gradient(
+    90deg,
+    var(--heritage-secondary),
+    var(--heritage-primary)
+  ) !important;
+}
+
+/* =====================================================
+   13. FORM CONTROLS
+===================================================== */
+
+.hs404-site input,
+.hs404-site select,
+.hs404-site textarea {
+  accent-color: var(--heritage-primary);
+}
+
+.hs404-site input:focus,
+.hs404-site select:focus,
+.hs404-site textarea:focus {
+  border-color: var(--heritage-accent) !important;
+}
+
+.hs404-site :focus-visible {
+  outline-color: var(--heritage-accent);
+}
+
+/* =====================================================
+   14. FOOTER
+===================================================== */
+
+.hs404-site .h-footer {
+  background-color: var(--heritage-card) !important;
+
+  border-color: var(--heritage-border) !important;
+}
+
+.hs404-site .h-footer a:hover {
+  color: var(--heritage-accent) !important;
+}
+
+/* =====================================================
+   15. PREMIUM SCROLLBAR
+===================================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--heritage-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--heritage-secondary);
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--heritage-primary);
+}
+
+/* =====================================================
+   16. TEXT SELECTION
+===================================================== */
+
+::selection {
+  background: var(--heritage-primary);
+
+  color: #171210;
+}
+
+/* =====================================================
+   17. RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 600px) {
+  img[src*="hs404-navbar-logo.webp"],
+  img[src*="hs404-logo.webp"] {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}
+
+/* =====================================================
+   18. ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body,
+  .hs404-site .h-btn,
+  .hs404-site .hc-primary,
+  .hs404-site .h-brand img {
+    transition: none !important;
+  }
+}
+:root[data-theme="light"] {
+  color-scheme: light !important;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark !important;
+}

@@ -1,17 +1,17 @@
 /* Reference-inspired, isolated hero. No external background or WebGL assets. */
 .hs404-site .hc-hero {
-  --hc-bg: #101313; --hc-ink: #f5f7f6; --hc-muted: #b0beb9;
-  --hc-mint: #7ae4be; --hc-deep: #152a24; --hc-line: #a2e4c52e;
-  --hc-grid: #70c4a51e; --hc-primary: #f2f8f5; --hc-primary-text: #10271e;
+  --hc-bg: #1e1b19; --hc-ink: #faf6ee; --hc-muted: #b7aa99;
+  --hc-mint: #ff7959; --hc-deep: #29231f; --hc-line: #ffc0872e;
+  --hc-grid: #ee49291e; --hc-primary: #faf6ee; --hc-primary-text: #21140e;
   position: relative; isolation: isolate; overflow: hidden;
   min-height: calc(100svh - 78px); display: flex; align-items: center;
   padding: clamp(64px, 8vh, 110px) 0 30px;
   color: var(--hc-ink); background: var(--hc-bg);
 }
 :root[data-theme="light"] .hs404-site .hc-hero {
-  --hc-bg: #f2f8f5; --hc-ink: #142d24; --hc-muted: #49675b;
-  --hc-mint: #237a5b; --hc-deep: #d5ebe1; --hc-line: #237a5b29;
-  --hc-grid: #237a5b20; --hc-primary: #3eb489; --hc-primary-text: #092a20;
+  --hc-bg: #faf6ee; --hc-ink: #27211d; --hc-muted: #6b5e52;
+  --hc-mint: #b93820; --hc-deep: #e1d5bf; --hc-line: #b9382029;
+  --hc-grid: #b9382020; --hc-primary: #ee4929; --hc-primary-text: #21140e;
 }
 .hs404-site .hc-atmosphere { position:absolute; inset:0; pointer-events:none; z-index:-1; overflow:hidden;
   background: radial-gradient(ellipse at 78% 58%, var(--hc-deep), transparent 60%), linear-gradient(180deg, var(--hc-bg) 5%, transparent 70%); }

@@ -1,6 +1,6 @@
 /* HS404 — editorial service directory. Scoped to /services only. */
-.hs404-site .sp-main { --sp-mint:#7ae4be; --sp-ink:#10251b; --sp-glow:#3eb48920; }
-:root[data-theme="light"] .hs404-site .sp-main { --sp-mint:#237a5b; --sp-ink:#fff; --sp-glow:#3eb48919; }
+.hs404-site .sp-main { --sp-mint:#ff7959; --sp-ink:#21140e; --sp-glow:#ee492920; }
+:root[data-theme="light"] .hs404-site .sp-main { --sp-mint:#b93820; --sp-ink:#fff; --sp-glow:#ee492919; }
 .hs404-site .sp-hero { padding:36px 0 0; border-bottom:1px solid var(--h-line); background:radial-gradient(ellipse at 85% 20%,var(--sp-glow),transparent 60%); }
 .hs404-site .sp-crumb { display:flex; align-items:center; gap:9px; font-size:13px; color:var(--h-muted); margin-bottom:42px; }
 .hs404-site .sp-crumb [aria-current] { color:var(--sp-mint); }
